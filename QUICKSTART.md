@@ -1,6 +1,6 @@
 # 🚀 Quick Start Guide
 
-Get Hammad Fruit Store up and running in 5 minutes!
+Get Fruit mStore up and running in 5 minutes!
 
 ## Prerequisites Check
 
@@ -29,7 +29,7 @@ cp .env.example .env
 npm start
 ```
 
-Backend will run on `http://localhost:5000`
+Backend will run on `http://localhost:5001`
 
 ### 2. Frontend Setup (Terminal 2)
 
